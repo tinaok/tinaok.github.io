@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290" width="360" height="290" role="img" aria-labelledby="t d">
+  <title id="t">Double Renner effect in MgNC/MgCN</title>
+  <desc id="d">Schematic potential energy curves along the MgNC to MgCN isomerisation path. The excited Ã state is a degenerate Π state at both linear ends and splits into A′ and A″ components when the molecule bends, so the Renner effect appears twice.</desc>
+  <rect width="360" height="290" rx="14" fill="#F6F9FA"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#33424F">
+    <!-- Molecules: linear MgNC, bent, linear MgCN -->
+    <g stroke="#33424F" stroke-width="2.2">
+      <line x1="38" y1="44" x2="62" y2="44"/><line x1="62" y1="41" x2="84" y2="41"/><line x1="62" y1="47" x2="84" y2="47"/>
+      <line x1="176" y1="54" x2="204" y2="54"/><line x1="176" y1="58" x2="204" y2="58"/><line x1="190" y1="28" x2="190" y2="54"/>
+      <line x1="278" y1="44" x2="302" y2="44"/><line x1="302" y1="41" x2="324" y2="41"/><line x1="302" y1="47" x2="324" y2="47"/>
+    </g>
+    <g font-size="8.5" font-weight="700" text-anchor="middle" fill="#fff">
+      <circle cx="36" cy="44" r="11" fill="#7A8B99"/><text x="36" y="47">Mg</text>
+      <circle cx="62" cy="44" r="8" fill="#2F6F8F"/><text x="62" y="47">N</text>
+      <circle cx="86" cy="44" r="8" fill="#33424F"/><text x="86" y="47">C</text>
+      <circle cx="190" cy="25" r="11" fill="#7A8B99"/><text x="190" y="28">Mg</text>
+      <circle cx="176" cy="56" r="8" fill="#2F6F8F"/><text x="176" y="59">N</text>
+      <circle cx="204" cy="56" r="8" fill="#33424F"/><text x="204" y="59">C</text>
+      <circle cx="276" cy="44" r="11" fill="#7A8B99"/><text x="276" y="47">Mg</text>
+      <circle cx="302" cy="44" r="8" fill="#33424F"/><text x="302" y="47">C</text>
+      <circle cx="326" cy="44" r="8" fill="#2F6F8F"/><text x="326" y="47">N</text>
+    </g>
+    <g font-size="14" fill="#5c6372" text-anchor="middle"><text x="132" y="49">⇄</text><text x="246" y="49">⇄</text></g>
+    <!-- Axes -->
+    <g stroke="#9AA6B2" stroke-width="1.2" fill="none">
+      <line x1="40" y1="88" x2="40" y2="252"/><line x1="40" y1="252" x2="334" y2="252"/>
+    </g>
+    <text x="0" y="0" font-size="10.5" fill="#5c6372" transform="translate(28 172) rotate(-90)" text-anchor="middle">Energy</text>
+    <g font-size="10.5" fill="#5c6372" text-anchor="middle">
+      <text x="56" y="266">MgNC</text><text x="190" y="266">bent</text><text x="320" y="266">MgCN</text>
+      <text x="188" y="282" font-size="9.5">isomerisation path</text>
+    </g>
+    <!-- Ã state: degenerate (Π) at both linear ends, split when bent -->
+    <path d="M56 140 C112 140 146 92 190 92 C236 92 280 132 320 132" fill="none" stroke="#17707C" stroke-width="2.6"/>
+    <path d="M56 140 C112 140 148 118 190 118 C234 118 280 132 320 132" fill="none" stroke="#0B3C5D" stroke-width="2.6"/>
+    <circle cx="56" cy="140" r="4" fill="#17707C"/><circle cx="320" cy="132" r="4" fill="#17707C"/>
+    <!-- X̃ ground state: double well -->
+    <path d="M56 222 C118 222 150 184 190 184 C236 184 270 208 320 208" fill="none" stroke="#7A8B99" stroke-width="2.4" stroke-dasharray="6 4"/>
+    <g font-size="11.5" font-weight="600">
+      <text x="196" y="86" fill="#17707C">Ã ²A″</text>
+      <text x="196" y="136" fill="#0B3C5D">Ã ²A′</text>
+      <text x="250" y="226" fill="#5c6372">X̃ ²A′</text>
+      <text x="52" y="158" font-size="10" font-weight="500" fill="#17707C">²Π</text>
+      <text x="312" y="150" font-size="10" font-weight="500" fill="#17707C">²Π</text>
+    </g>
+    <text x="190" y="162" font-size="11"font-weight="700" text-anchor="middle" fill="#0B3C5D">double Renner effect</text>
+  </g>
+</svg>
